@@ -2,9 +2,20 @@ Welcome, we are Berta Estevez, Valentina Larrahona and Carles Roman. Here you ca
 
 **CONTENTS**
 
+**Ideation Process**
 
 * [Value propositions] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Value-propositions)
 
 * [Description] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Description)
+
+**Project development**
+
+[Requirements] ()
+
+[Flow Diagram]()
+
+[Hardwares List] ()
+
+[Pseudocode] ()
 
  
