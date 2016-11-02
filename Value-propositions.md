@@ -10,6 +10,8 @@
 
 * Música-Vibración: transmit music through vibration for deaf people. In this way they can feel music.
 
-* An outside thermometer that makes light in function of the temperature. So if you are late in the morning, and you have to dress up, you can look to the thermometer without going to the balcony. 
+* An outside thermometer that makes light in function of the temperature. So if you are late in the morning, and you have to dress up, you can look to the thermometer without going to the balcony.
+
+* This is a game to educate children on vial security 
 
 * Food dispenser for cats or dogs. It is perfect for people who leave their pet at home all the day.
