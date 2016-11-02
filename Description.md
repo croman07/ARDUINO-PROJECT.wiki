@@ -1,0 +1,2 @@
+This is a game to educate children on vial security. 
+It consists on a kind of a carpet where there’s a road and some complements that are traffic lights, stops, and giving ways.  The child can choose some places to put the complements through the road. When he starts to play, he has to go with a car through the road, and when he finds, for example, a red traffic light he has to stop; if it’s green he has to go on. When he does it correct, he win a point, if not he lose a point.
