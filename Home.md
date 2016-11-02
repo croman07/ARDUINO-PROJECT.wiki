@@ -1,3 +1,3 @@
-[Description] (https://github.com/pratipo/physical_comp/wiki)
+[Description] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Description)
 
  
