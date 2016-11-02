@@ -14,7 +14,7 @@ Welcome, we are Berta Estevez, Valentina Larrahona and Carles Roman. Here you ca
 
 [Flow Diagram](https://github.com/croman07/ARDUINO-PROJECT/wiki/Flow-Diagram)
 
-[Hardwares List] ()
+[Hardwares List] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Hardwares-List)
 
 [Pseudocode] ()
 
