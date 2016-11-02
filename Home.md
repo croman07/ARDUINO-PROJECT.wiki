@@ -10,7 +10,7 @@ Welcome, we are Berta Estevez, Valentina Larrahona and Carles Roman. Here you ca
 
 **Project development**
 
-[Requirements] ()
+[Requirements] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Requirements)
 
 [Flow Diagram]()
 
