@@ -10,6 +10,8 @@ Welcome, we are Berta Estevez, Valentina Larrahona and Carles Roman. Here you ca
 
 **Project development**
 
+[G code ] (https://github.com/grbl/grbl/wiki/G-Code-Examples)
+
 [Types of code] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Types-of-motors/_edit)
 
 [Requirements] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Requirements)
