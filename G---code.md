@@ -1,5 +1,0 @@
-**Description**
-
-**Referents**
-
-[G - code] ()
