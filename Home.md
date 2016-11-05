@@ -10,7 +10,7 @@ Welcome, we are Berta Estevez, Valentina Larrahona and Carles Roman. Here you ca
 
 **Project development**
 
-[G code ] (https://github.com/croman07/ARDUINO-PROJECT/wiki/What-is-a-G-Code%3F)
+[G code ] (https://github.com/croman07/ARDUINO-PROJECT/wiki/What-is-a-G-Code%3F1)
 
 [Types of motors] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Types-of-motors/_edit)
 
