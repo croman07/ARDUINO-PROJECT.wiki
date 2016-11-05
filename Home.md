@@ -20,6 +20,6 @@ Welcome, we are Berta Estevez, Valentina Larrahona and Carles Roman. Here you ca
 
 [Hardwares List] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Hardwares-List)
 
-[Pseudocode] ()
+[Pseudocode] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Pseudocode)
 
  
