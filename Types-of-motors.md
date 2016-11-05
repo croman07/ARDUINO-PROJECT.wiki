@@ -1,1 +1,5 @@
-**G - code**
+**DC motor**
+
+**Steper motor**
+
+**Servo**
