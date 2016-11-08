@@ -22,6 +22,8 @@ Welcome, we are Berta Estevez, Valentina Larrahona and Carles Roman. Here you ca
 
 [Pseudocode] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Pseudocode)
 
+[Circuit] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Circuit)
+
 
 [Wiki_Raul] (https://github.com/pratipo/physical_comp/wiki)
 
