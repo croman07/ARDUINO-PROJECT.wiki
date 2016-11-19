@@ -1,3 +1,4 @@
-Small printer for big surfaces.. 
+Small printer for large surfaces.
 
-To be continued...
+It is a printer that, with a marker / chalk placed in its central part, will draw children's games on a big surface.
+In our project we will draw the typical game of the "xarranca". In that way, children will enjoy a typical game together but with the help of modern technology.
