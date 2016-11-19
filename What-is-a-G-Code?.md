@@ -1,6 +1,6 @@
 **Description**
 
-Gcode is the common name for **numerical control programming** language. It’s a way for our project to tell the machine to move various points at a desired speed, control the spindle speed, turn on and off various coolants, and other things.. So, basically, is a language that allows people to tell computerized machine tools how to make something.  
+Gcode is the common name for **numerical control programming** language. It’s a way for our project to tell the machine to move various points at a desired speed, control the spindle speed, turn on and off various coolants, and other things.. So, basically, it's a language that allows people to tell computerized machine tools how to make something.  
 
 The code can tell the machine tool what type of action to perform:
 · Rapid movement
