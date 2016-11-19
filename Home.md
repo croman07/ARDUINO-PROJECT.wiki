@@ -8,7 +8,10 @@ Welcome, we are Berta Estevez, Valentina Larrahona and Carles Roman. Here you ca
 
 * [Description] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Description)
 
-**Project development**
+* [Printer Structure] ()
+
+
+**PROJECT DEVELOPMENT**
 
 [G code ] (https://github.com/croman07/ARDUINO-PROJECT/wiki/What-is-a-G-Code%3F)
 
