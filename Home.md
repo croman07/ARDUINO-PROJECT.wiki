@@ -8,7 +8,7 @@ Welcome, we are Berta Estevez, Valentina Larrahona and Carles Roman. Here you ca
 
 * [Description] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Description)
 
-* [Printer Structure] ()
+* [Printer Structure] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Printer-Structure)
 
 
 **PROJECT DEVELOPMENT**
