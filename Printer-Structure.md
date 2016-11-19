@@ -12,3 +12,5 @@ Our printer is composed by:
 
 · Four 4,5V batteries
 
+https://github.com/croman07/ARDUINO-PROJECT/blob/master/Estructura.JPG
+
