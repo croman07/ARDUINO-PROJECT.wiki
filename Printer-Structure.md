@@ -1,4 +1,4 @@
-### **HOW WILL WE MAKE OUR PRINTER?**
+### **How will we make our printer?**
 
 Our printer is composed by:
 
