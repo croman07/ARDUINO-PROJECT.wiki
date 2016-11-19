@@ -1,6 +1,6 @@
-Project, ideas:
+**ARDUINO PROJECT - FIRST IDEAS**
 
-**Color-Rumba:** it consists on representing each musical note by a color, creating patterns and art for deaf people. So they can live music in a different way.
+**·Color-Rumba:** it consists on representing each musical note by a color, creating patterns and art for deaf people. So they can live music in a different way.
 
 **·Polygraph:** typical game "jo mai-mai" that turns on an alarm when you lie
 
