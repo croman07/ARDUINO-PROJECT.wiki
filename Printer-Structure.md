@@ -14,4 +14,6 @@ Our printer is composed by:
 
 ![](https://github.com/croman07/ARDUINO-PROJECT/blob/master/Estructura.JPG)
 
+![](https://github.com/croman07/ARDUINO-PROJECT/blob/master/Estructura%202.JPG)
+
 
