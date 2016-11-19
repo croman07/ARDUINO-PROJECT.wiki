@@ -1,7 +1,7 @@
-* 2 motors
-* Driver Stepper motor
-* Arduino
-* Structure
-* 3 wheels
+* 2 Stepper motors
+* 2 Drivers Stepper motor
+* Arduino Uno
+* Wood structure
+* 3 wheels 
 * Marker
-* 2 12V - 24V external sources
+* 4 batteries 4.5V
