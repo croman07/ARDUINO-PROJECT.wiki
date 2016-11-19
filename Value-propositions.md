@@ -11,3 +11,7 @@ Ducha: a shower that calculates the quantity of water that you waste and changes
 Impresora portátil: printer that lets you print on a big paper without using a plotter. It moves around paper without connecting it on the plug.
 
 Música-Vibración: transmit music through vibration for deaf people. In this way they can feel music
+
+An outside thermometer that makes light in function of the temperature. So if you are late in the morning, and you have to dress up, you can look to the thermometer without going to the balcony. 
+
+Food dispenser for cats or dogs. It is perfect for people who leave their pet at home all the day.
