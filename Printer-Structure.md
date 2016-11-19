@@ -1,0 +1,13 @@
+### **HOW WILL WE MAKE OUR PRINTER?**
+
+Our printer is composed by:
+
+· A wooden base of DM
+
+· Two 6cm diameter side wheels
+
+· A front and center wheel of 2,5cm diameter
+
+· Marker (placed between the two side wheels)
+
+· Four 4,5V batteries
