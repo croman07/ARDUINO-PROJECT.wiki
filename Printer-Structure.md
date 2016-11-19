@@ -11,3 +11,4 @@ Our printer is composed by:
 · Marker (placed between the two side wheels)
 
 · Four 4,5V batteries
+
