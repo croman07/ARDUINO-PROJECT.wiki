@@ -27,6 +27,7 @@ Welcome, we are Berta Estevez, Valentina Larrahona and Carles Roman. Here you ca
 
 [Circuit] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Circuit)
 
+[Circuit] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Drawing-Structure)
 
 [Wiki_Raul] (https://github.com/pratipo/physical_comp/wiki)
 
