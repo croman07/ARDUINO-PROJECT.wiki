@@ -1,8 +1,8 @@
 Welcome, we are Berta Estevez, Valentina Larrahona and Carles Roman. Here you can find all the information about our Arduino Project.
 
-**CONTENTS**
+### **CONTENTS**
 
-**Ideation Process**
+**IDEATION PROCESS**
 
 * [Value propositions] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Value-propositions)
 
