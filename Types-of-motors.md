@@ -23,4 +23,6 @@ To sum up, the DC Motors are fast and continuous rotation motors, used for anyth
 
 So, for our printer, we need a Stepper motor because we want to control the movement precisely and it has to move slowly to print accurately.
 
+**Referents**
+
 [Motors] (https://github.com/pratipo/physical_comp/wiki/motors)
