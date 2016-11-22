@@ -2,6 +2,15 @@ Welcome, we are Berta Estevez, Valentina Larrahona and Carles Roman. Here you ca
 
 ### **CONTENTS**
 
+**THEORY**
+
+* [Wiki_Raul] (https://github.com/pratipo/physical_comp/wiki)
+
+* [G code ] (https://github.com/croman07/ARDUINO-PROJECT/wiki/What-is-a-G-Code%3F)
+
+* [Types of motors] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Types-of-motors)
+
+
 **IDEATION PROCESS**
 
 * [Value propositions] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Value-propositions)
@@ -13,22 +22,18 @@ Welcome, we are Berta Estevez, Valentina Larrahona and Carles Roman. Here you ca
 
 **PROJECT DEVELOPMENT**
 
-[G code ] (https://github.com/croman07/ARDUINO-PROJECT/wiki/What-is-a-G-Code%3F)
+* [Requirements] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Requirements)
 
-[Types of motors] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Types-of-motors)
+* [Flow Diagram](https://github.com/croman07/ARDUINO-PROJECT/wiki/Flow-Diagram)
 
-[Requirements] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Requirements)
+* [Hardwares List] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Hardwares-List)
 
-[Flow Diagram](https://github.com/croman07/ARDUINO-PROJECT/wiki/Flow-Diagram)
+* [Pseudocode] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Pseudocode)
 
-[Hardwares List] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Hardwares-List)
+* [Circuit] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Circuit)
 
-[Pseudocode] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Pseudocode)
+* [Drawing Structure] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Drawing-Structure)
 
-[Circuit] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Circuit)
 
-[Drawing Structure] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Drawing-Structure)
-
-[Wiki_Raul] (https://github.com/pratipo/physical_comp/wiki)
 
  
