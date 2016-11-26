@@ -1,4 +1,4 @@
-* 2 Stepper motors
+* [2 Stepper motors] (http://www.digikey.es/product-detail/es/ROB-10846/1568-1106-ND/5318748?WT.mc_id=IQ_9202_G_pla5318748&wt.srch=1&wt.medium=cpc&WT.srch=1&mkwid=s&pcrid=110703572597&pkw&pmt&pdv=c)
 * [2 Drivers Stepper motor] (https://www.pololu.com/product/1182)
 * [Arduino Uno] (https://www.arduino.cc/en/Main/ArduinoBoardUno)
 * Wood structure
