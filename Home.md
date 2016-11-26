@@ -34,6 +34,8 @@ Welcome, we are Berta Estevez, Valentina Larrahona and Carles Roman. Here you ca
 
 * [Drawing Structure] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Drawing-Structure)
 
+**CODE DEVELOPMENT**
+
 
 
  
