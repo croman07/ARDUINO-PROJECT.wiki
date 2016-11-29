@@ -2,6 +2,8 @@ Hey welcome! We are Berta Estèvez, Valentina Larrahona and Carles Roman of Elis
 
 We will structure our Wiki in a chronological way, therefore we will begin with the process of ideation, in which we go through a ~~small crisis~~ in the selection of our final proposal. As you can see, the project won't be defined concretely until the end.
 
+***
+
 ### **CONTENTS**
 
 **THEORY**
