@@ -1,10 +1,12 @@
+### **PROJECT'S NAME**
+
+
 Hey welcome! We are Berta Estèvez, Valentina Larrahona and Carles Roman of Elisava University of Barcelona. In this Wiki you can find all the necessary information for the development of our Arduino project, first ideas, ~~times of crisis and despair~~, problems, solutions, code, and final project.
 
 We will structure our Wiki in a chronological way, therefore we will begin with the ideation process, in which we go through a ~~small crisis~~ in the selection of our final proposal. As you can see, the project won't be defined concretely until the end.
 
 ***
 
-### **CONTENTS**
 
 
 **IDEATION PROCESS**
