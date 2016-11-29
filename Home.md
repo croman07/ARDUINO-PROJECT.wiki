@@ -6,14 +6,6 @@ We will structure our Wiki in a chronological way, therefore we will begin with 
 
 ### **CONTENTS**
 
-**THEORY**
-
-* [Wiki_Raul] (https://github.com/pratipo/physical_comp/wiki)
-
-* [G code ] (https://github.com/croman07/ARDUINO-PROJECT/wiki/What-is-a-G-Code%3F)
-
-* [Types of motors] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Types-of-motors)
-
 
 **IDEATION PROCESS**
 
@@ -39,6 +31,17 @@ We will structure our Wiki in a chronological way, therefore we will begin with 
 * [Drawing Structure] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Drawing-Structure)
 
 **CODE DEVELOPMENT**
+
+
+**THEORY**
+
+* [Wiki_Raul] (https://github.com/pratipo/physical_comp/wiki)
+
+* [G code ] (https://github.com/croman07/ARDUINO-PROJECT/wiki/What-is-a-G-Code%3F)
+
+* [Types of motors] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Types-of-motors)
+
+
 
 
 
