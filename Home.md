@@ -1,4 +1,4 @@
-![](https://github.com/croman07/ARDUINO-PROJECT/blob/master/Logo.jpg)
+![](https://github.com/croman07/ARDUINO-PROJECT/blob/master/logo.jpg)
 
 Hey welcome! We are Berta Estèvez, Valentina Larrahona and Carles Roman of Elisava University of Barcelona. In this Wiki you can find all the necessary information for the development of our Arduino project, first ideas, ~~times of crisis and despair~~, problems, solutions, code, and final project.
 
