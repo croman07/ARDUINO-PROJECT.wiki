@@ -35,7 +35,7 @@ We will structure our Wiki in a chronological way, therefore we will begin with 
 
 Before we get to the development of the final code for our printer, we investigate:
 
-* How to connect the stepper motor: 
+* [How to connect the stepper motor] (https://github.com/croman07/ARDUINO-PROJECT/wiki/How-to-connect-the-stepper-motor)
 
 * [Wiki_Raul] (https://github.com/pratipo/physical_comp/wiki)
 
