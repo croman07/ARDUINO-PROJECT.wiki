@@ -14,4 +14,4 @@ Here you can see the hardwares that we need. Every hardwares has a different fun
 
 * **Wood structure**
 
-* **3 wheels **
+* **3 wheels**
