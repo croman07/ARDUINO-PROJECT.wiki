@@ -1,4 +1,4 @@
-´´
+```
 int stepsPerRevolution = 200;
 #include <Stepper.h>
 Stepper myStepper (stepsPerRevolution,8,9,10,11);
@@ -32,4 +32,4 @@ void loop(){
   Serial.println("endarrera");
 }
 }
-´´
+```
