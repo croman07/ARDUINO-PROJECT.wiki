@@ -53,7 +53,7 @@ From here, our initial idea was to develop a code for the game of "Xerranca"
 
 But we realized that we could do much more. We also made the game "three in ratlla" and decided to give a more artistic function to our printer. From geometric shapes in loop to pictorial curves. We thus became tech artists. 
 
-*[Final Code] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Final-Code)
+* [Final Code] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Final-Code)
 
 **THEORY**
 
