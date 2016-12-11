@@ -25,11 +25,11 @@ We will structure our Wiki in a chronological way, therefore we will begin with 
 
 * [Hardwares List] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Hardwares-List)
 
-* [Pseudocode] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Pseudocode)
-
 * [Circuit] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Circuit)
 
 * [Drawing Structure] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Drawing-Structure)
+
+* [Pseudocode] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Pseudocode)
 
 **CODE DEVELOPMENT**
 
