@@ -37,6 +37,10 @@ Before we get to the development of the final code for our printer, we investiga
 
 * [How to connect the stepper motor] (https://github.com/croman07/ARDUINO-PROJECT/wiki/How-to-connect-the-stepper-motor)
 
+Once we get the motors connected correctly and safely, we begin to make the movement code to get our printer to move to different directions:
+
+* [How to go forward] (https://github.com/croman07/ARDUINO-PROJECT/wiki/How-to-go-forward)
+
 * [Wiki_Raul] (https://github.com/pratipo/physical_comp/wiki)
 
 * [G code ] (https://github.com/croman07/ARDUINO-PROJECT/wiki/What-is-a-G-Code%3F)
