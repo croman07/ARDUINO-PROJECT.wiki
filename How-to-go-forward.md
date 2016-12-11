@@ -1,3 +1,4 @@
+This was the first attempt to make the printer go forward
 
 ```arduino
 #define Velocity 4000
@@ -105,7 +106,7 @@ void line (int p, boolean dir) {
 
 ```
 
-On the second attempt to make the printer go forward was the next. To do this we connected buttons and saw that there was only movement if the button was held tight, therefore we decided not to use it and try another way. 
+The second attempt to make the printer go forward was the next. To do this we connected buttons and saw that there was only movement if the button was held tight, therefore we decided not to use it and try another way. 
 
 ```arduino
 #define Velocity 4000
