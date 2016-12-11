@@ -43,7 +43,7 @@ Once we get the motors connected correctly and safely, we begin to make the move
 
 * [How to go backward] (https://github.com/croman07/ARDUINO-PROJECT/wiki/How-to-go-forward-and-backward)
 
-After understanding how we can make our robot move, we look to give different speeds to the engines
+Then, we look to give different speeds to the engines
 
 * [Different speeds] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Different-speeds)
 
