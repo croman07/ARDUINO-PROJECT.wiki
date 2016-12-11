@@ -1,4 +1,4 @@
-This is our first try to go forward
+On the first attempt to make the printer go forward was the next. To do this we connected buttons and saw that there was only movement if the button was held tight, therefore we decided not to use it and try another way. 
 
 ```arduino
 #define Velocity 4000
