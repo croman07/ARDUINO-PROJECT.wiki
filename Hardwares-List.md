@@ -4,7 +4,7 @@ Here you can see the hardwares that we need. Every hardwares has a different fun
 
 * **[2 Drivers Stepper motor A4988] (https://www.pololu.com/product/1182)**: This stepper motor driver lets us control one bipolar stepper motor at up to 2 A output current per coil. So in our project we will need 2 drivers, one for each stepper motor. 
 
-* **[Arduino Uno] (https://www.arduino.cc/en/Main/ArduinoBoardUno)**
+* **[Arduino Uno] (https://www.arduino.cc/en/Main/ArduinoBoardUno)**: Arduino/Genuino Uno is a microcontroller board based on the ATmega328P. This Arduino fits perfectly to the printer's wooden base. Thanks to this we can make the necessary connections between the motors, developed code and transmitted energy.
 
 * **[4 batteries 4.5V] (http://www.diotronic.com/pila-varta-4-5v-3r12-alkalina_12332/)**: To get the wheels to move, we need electric power that will be connected to the motors.
 
