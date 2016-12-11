@@ -1,4 +1,4 @@
-**Steper motor**
+**Stepper motor**
 
 A Stepper motor is a motor that divides the full rotation in different steps, so it lets you decide the angle of rotation you want it to turn. It can rotate 15º, 30º, 45º… depending on the magnets that are aligned, because it works with an electromagnetic system. 
 Stepper motors require an external control circuit or micro controller as an Arduino to energise each electromagnet and make the motor turn. 
