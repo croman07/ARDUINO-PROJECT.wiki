@@ -1,6 +1,6 @@
 Here you can see the hardwares that we need. Every hardwares has a different function to make more easy the control of our final printer  
 
-* [2 Stepper motors](http://www.digikey.es/product-detail/es/ROB-10846/1568-1106-ND/5318748 WT.mc_id=IQ_9202_G_pla5318748&wt.srch=1&wt.medium=cpc&WT.srch=1&mkwid=s&pcrid=110703572597&pkw&pmt&pdv=c)
+* [2 Stepper motors](http://www.digikey.es/product-detail/es/ROB-10846/1568-1106-ND/5318748 WT.mc_id=IQ_9202_G_pla5318748&wt.srch=1&wt.medium=cpc&WT.srch=1&mkwid=s&pcrid=110703572597&pkw&pmt&pdv=c): We decided to use this type of motors for its great angular turning capacity and for its positioning accuracy, a very important thing in our project.
 * [2 Drivers Stepper motor] (https://www.pololu.com/product/1182)
 * [Arduino Uno] (https://www.arduino.cc/en/Main/ArduinoBoardUno)
 * [Marker] (http://pilot-es.es/index.php?route=product%2Fproduct&product_id=1186)
