@@ -41,6 +41,8 @@ Once we get the motors connected correctly and safely, we begin to make the move
 
 * [How to go forward] (https://github.com/croman07/ARDUINO-PROJECT/wiki/How-to-go-forward)
 
+* [How to go backward] (https://github.com/croman07/ARDUINO-PROJECT/wiki/How-to-go-forward-and-backward)
+
 * [Wiki_Raul] (https://github.com/pratipo/physical_comp/wiki)
 
 * [G code ] (https://github.com/croman07/ARDUINO-PROJECT/wiki/What-is-a-G-Code%3F)
