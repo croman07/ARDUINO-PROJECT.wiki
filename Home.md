@@ -32,6 +32,7 @@ We will structure our Wiki in a chronological way, therefore we will begin with 
 * [Pseudocode] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Pseudocode)
 
 **CODE DEVELOPMENT**
+
 Before we get to the development of the final code for our printer, we investigate:
 
 * How to connect the stepper motor: 
