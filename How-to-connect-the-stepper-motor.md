@@ -1,3 +1,5 @@
+In the next code you can see how we managed to connect the two stepper motor to the Arduino Uno:
+
 ```arduino
 int stepsPerRevolution = 200;
 #include <Stepper.h>
