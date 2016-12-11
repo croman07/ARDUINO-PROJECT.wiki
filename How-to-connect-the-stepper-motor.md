@@ -1,4 +1,4 @@
-int stepsPerRevolution = 200;
+```____int stepsPerRevolution = 200;
 #include <Stepper.h>
 Stepper myStepper (stepsPerRevolution,8,9,10,11);
 Stepper myStepper1 (stepsPerRevolution,3,4,5,6);
@@ -30,4 +30,4 @@ void loop(){
   //els dos motors van endarrera
   Serial.println("endarrera");
 }
-}
+}´´´
