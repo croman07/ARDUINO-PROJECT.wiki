@@ -19,8 +19,6 @@ We will structure our Wiki in a chronological way, therefore we will begin with 
 
 **PROJECT DEVELOPMENT**
 
-* [Requirements] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Requirements)
-
 * [Flow Diagram](https://github.com/croman07/ARDUINO-PROJECT/wiki/Flow-Diagram)
 
 * [Hardwares List] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Hardwares-List)
