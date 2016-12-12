@@ -68,8 +68,7 @@ void loop() {
   delay(30);
 
   if (c == 0 && l == 1){      //When you press the first button that pass the following:
- tresenratlla (turn90, 1000, t, true);
-  //xerranca (turn90, volta, t, true);
+  xerranca (turn90, volta, t, true);
  
  
   
@@ -77,8 +76,8 @@ void loop() {
   }
 
   if (c1 ==0 && l1 ==1){        // When you press the second button that pass the following
-// tresenratlla (turn90, volta*3, t, true);
-archright (volta,2, true);
+tresenratlla (turn90, volta*3, t, true);
+
   }
   
 
