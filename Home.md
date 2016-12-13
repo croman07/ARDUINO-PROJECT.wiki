@@ -59,6 +59,8 @@ But we realized that we could do much more. We also made the game "tres en ratll
 
 * [Triangle] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Triangle)
 
+* [Waves] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Waves)
+
 And here you can see what our printer can draw:  
 
 * [Final Code] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Final-Code)
