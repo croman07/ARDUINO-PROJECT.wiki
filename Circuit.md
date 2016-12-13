@@ -7,6 +7,9 @@ During this process, we had certain difficulties in understanding the connection
 
 ![] (https://github.com/croman07/ARDUINO-PROJECT/blob/master/Circuit.png)
 
+
+In our project we need two drivers, so we have done two connections (one for each motor)
+
 ![] (https://github.com/croman07/ARDUINO-PROJECT/blob/master/Circuit.jpeg)
 
 [Circuit] (https://github.com/pratipo/physical_comp/wiki/motors)
