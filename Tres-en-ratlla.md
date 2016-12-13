@@ -22,14 +22,8 @@ int button3 = 11;     // the number of the pushbutton pin 3
 int volta = 1248;     // The number that makes the motor when does when I tell it to make a "volta"
 int t = 100;          // Time waiting for the car to perform an action behind another
 int turn90 = 3075;    // Turns you have to make the car to rotate 90 degrees
-int turn60 = 4050;    // Turns you have to make the car to rotate 60 degrees
-int p2 = 0;           // the number of multiplier that tells us how fast one engine is more than another
-int l = 0;            // defined the lastcurrent of the button 1
-int l1 = 0;           // defined the lastcurrent of the button 2
-int l2 = 0;           // defined the lastcurrent of the button 3
-int c = 0;            // defined the current number of the button 1
-int c1 = 0;           // defined the current number of the button 2
-int c2 = 0;           // defined the current number of the button 3
+
+
 
 
 void setup() {
@@ -51,19 +45,7 @@ void setup() {
 }
 
 void loop() {
-  // save the current state as the last state,
-  //for next time through the loop
-  l = c;                  //button 1             
-  l1 = c1;                //button 2               
-  l2 = c2;                //button 3
 
-  // read the current pushbutton input pin:
-  c = digitalRead(13);    //button 1
-  c1 = digitalRead(12);   //button 2
-  c2 = digitalRead(11);   //button 3
-
-   // Delay a little bit to avoid bouncing
-  delay(30);
 
 // Function to create a "tres en ratlla":
 
