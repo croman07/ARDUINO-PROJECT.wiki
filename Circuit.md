@@ -1,3 +1,5 @@
+![] (https://github.com/croman07/ARDUINO-PROJECT/blob/master/Circuit.png)
+
 ![] (https://github.com/croman07/ARDUINO-PROJECT/blob/master/Circuit.jpeg)
 
 [Circuit] (https://github.com/pratipo/physical_comp/wiki/motors)
