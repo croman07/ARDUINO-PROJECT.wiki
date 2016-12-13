@@ -97,3 +97,7 @@ void rotation (int p, boolean dir) {
 }
 
 ```
+
+Here you can see the final graphic draw: 
+
+![] (https://github.com/croman07/ARDUINO-PROJECT/blob/master/Square.jpeg)
