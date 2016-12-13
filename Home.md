@@ -41,7 +41,7 @@ Once we get the motors connected correctly and safely, we begin to make the move
 
 * [How to go backward] (https://github.com/croman07/ARDUINO-PROJECT/wiki/How-to-go-forward-and-backward)
 
-Our reference for this part of the code was: [super easy] (https://www.dropbox.com/s/d991vhg2w30pcus/Motor2.ino?n=22030340)
+Our reference for this part of the code was: [click here] (https://www.dropbox.com/s/d991vhg2w30pcus/Motor2.ino?n=22030340)
 
 Then, we look to give different speeds to the engines
 
