@@ -113,5 +113,6 @@ void archright (int p, int p2, boolean dir) {
 
   }
 }
+```
 
 ![] (https://github.com/croman07/ARDUINO-PROJECT/blob/master/Waves.jpeg)
