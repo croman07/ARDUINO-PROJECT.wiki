@@ -22,6 +22,8 @@ int button3 = 11;     // the number of the pushbutton pin 3
 int volta = 1248;     // The number that makes the motor when does when I tell it to make a "volta"
 int t = 100;          // Time waiting for the car to perform an action behind another
 int turn90 = 3075;    // Turns you have to make the car to rotate 90 degrees
+int turn60 = 4050;    // Turns you have to make the car to rotate 60 degrees
+
 
 
 
