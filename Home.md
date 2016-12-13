@@ -53,6 +53,8 @@ But we realized that we could do much more. We also made the game "tres en ratll
 
 * [Final Code] (https://github.com/croman07/ARDUINO-PROJECT/wiki/Final-Code)
 
+* [Video] (https://www.youtube.com/watch?v=66WgOb1saOg)
+
 **THEORY**
 
 * [Wiki_Raul] (https://github.com/pratipo/physical_comp/wiki)
