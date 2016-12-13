@@ -98,7 +98,7 @@ void rotation (int p, boolean dir) {
     delayMicroseconds(Velocity);      // It regulates the speed, the lower the speed.
   }
 }
-
+```
 
 Here you can see the final graphic draw:
 
