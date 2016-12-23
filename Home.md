@@ -75,7 +75,7 @@ And here you can see what our printer can draw:
 
 * [Making of] (https://www.youtube.com/watch?v=mN-wFzQ3kMc&feature=youtu.be)
 
-**[License] (https://github.com/croman07/ARDUINO-PROJECT/wiki/License)**
+***[License] (https://github.com/croman07/ARDUINO-PROJECT/wiki/License)**
 
 **THEORY**
 
